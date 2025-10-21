@@ -27,3 +27,7 @@ fi
 # exercise: Add a second argument to the function 
 # and make it give a greeting based on the new 
 # argument.
+# --- PART2-A: changes by Melanie Castillo ---
+echo "Hello from PART2-A"
+MY_COLOR="blue"
+echo "Favorite color is: $MY_COLOR"
